@@ -1,5 +1,5 @@
 
-### A basic Component
+## A basic Component
 This is a basic component extending [Component][1]. 
 ```js
 var Component = require('./sensibleComponent.js');
@@ -21,7 +21,7 @@ sensible.registerComponent('label[microtip]', MicroTip);
 
 When you add an element matching the selector `label[microtip]`, the constructor of `MicroTip` will run.
 
-#### DOM
+### DOM
 To interact with the `Microtip` element, you can use the `el` property. The `el` is a jQuery selection of the element that matched the selector your registered, `label[microtip]`.
 ```js
 // Add ARIA roles of menu https://w3c.github.io/aria-practices/#menu
