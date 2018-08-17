@@ -2,7 +2,7 @@
 ## A basic Component
 This is a basic component extending [Component][1]. 
 ```js
-var Component = require('./sensibleComponent.js');
+var Component = require('sensibleui/js/sensibleComponent.js');
 
 MicroTip = function (opts) {
 	var self = this;
